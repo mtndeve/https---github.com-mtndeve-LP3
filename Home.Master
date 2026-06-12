@@ -1,0 +1,62 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Home.master.cs" Inherits="legal.Home" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Asesoria Legal Global</title>
+    <link href="~/Content/Site.css?v=20260611" rel="stylesheet" type="text/css" runat="server" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="site-shell">
+            <header class="site-header">
+                <div class="top-strip">
+                    <div class="top-strip-inner">
+                        &nbsp;</div>
+                </div>
+
+                <div class="header-inner">
+                    <a class="brand-block" href="Default.aspx" aria-label="Asesoria Legal Global">
+                        <img src="Imagenes/logo%20Empresa.png" alt="Logo de Asesoria Legal Global" />
+                        <div>
+                            <strong>Asesoria Legal Global</strong>
+                            <span>Abogados y gestion documental</span>
+                        </div>
+                    </a>
+
+                    <nav class="main-nav" aria-label="Navegacion principal">
+                        <asp:HyperLink ID="HyperLink3" runat="server" NavigateUrl="~/Default.aspx">Inicio</asp:HyperLink>
+                        <a href="Registro.aspx">Registro</a>
+                        <a href="Ingreso.aspx">Ingreso</a>
+                        <a href="Gestion.aspx">Gestion documental</a>
+                    </nav>
+                </div>
+            </header>
+
+            <main class="page-container">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </main>
+
+            <footer class="site-footer">
+                <div class="footer-inner">
+                    <div>
+                        <strong>Asesoria Legal Global</strong>
+                        <p>Soluciones legales seguras, confidenciales y eficientes.</p>
+                    </div>
+                    <div class="footer-links">
+                        <span>Gestion documental</span>
+                        <span>Atencion profesional</span>
+                        <span>Copyright 2026</span>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </form>
+</body>
+</html>
